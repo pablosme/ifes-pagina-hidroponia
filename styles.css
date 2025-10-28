@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Cabeçalho */
+.barra-navegacao {
+    background-color: #8BC34A;
+    padding: 15px 0;
+}
+
+.container-navegacao {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logotipo {
+    color: #FF9800;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-navegacao {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu-navegacao a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu-navegacao a:hover {
+    color: #FF9800;
+}
+
+/* Conteúdo */
+.recipiente {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.secao-principal {
+    background-color: #f5f5f5;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.titulo-principal {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.subtitulo-principal {
+    font-size: 18px;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.secao-beneficios {
+    padding: 50px 0;
+}
+
+.titulo-secao {
+    font-size: 28px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grade-beneficios {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.cartao-beneficio {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.icone-beneficio {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.cartao-beneficio h3 {
+    color: #8BC34A;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.secao-tecnologia {
+    background-color: #f5f5f5;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.subtitulo-tecnologia {
+    font-size: 32px;
+    color: #FF9800;
+    margin-bottom: 20px;
+}
+
+.secao-chamada-acao {
+    background-color: #333;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.titulo-chamada-acao {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.descricao-chamada-acao {
+    font-size: 16px;
+    color: #ccc;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.botao-chamada-acao {
+    background-color: #FF9800;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.botao-chamada-acao:hover {
+    background-color: #8BC34A;
+}
+
+/* Formulário de Contato */
+.secao-formulario {
+    padding: 50px 0;
+    background-color: #f5f5f5;
+}
+
+.formulario-contato {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border: 1px solid #ddd;
+}
+
+.campo-formulario {
+    margin-bottom: 20px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    border-color: #8BC34A;
+    outline: none;
+}
+
+.botao-enviar {
+    background-color: #FF9800;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.botao-enviar:hover {
+    background-color: #8BC34A;
+}
+
+.secao-informacoes {
+    padding: 50px 0;
+}
+
+.informacoes-contato {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.informacoes-contato p {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #333;
+}
